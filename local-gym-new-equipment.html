@@ -4,182 +4,183 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local gym updates fitness floor with new equipment and expanded classes | The Valley Courier</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-  :root {
-    --ink: #1a1a1a;
-    --muted: #5f6368;
-    --rule: #d9d9d9;
-    --accent: #8b1e1e;
-    --bg: #ffffff;
-    --band: #f5f3ef;
-  }
+:root {
+  --ink:#1a1a1a;
+  --muted:#5f6368;
+  --rule:#d9d9d9;
+  --accent:#8b1e1e;
+  --bg:#ffffff;
+  --band:#f5f3ef;
+}
 
-  * { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-  }
+html, body {
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--ink);
+}
 
-  body {
-    font-family: "Source Serif 4", Georgia, serif;
-    -webkit-font-smoothing: antialiased;
-  }
+body {
+  font-family:"Source Serif 4", Georgia, serif;
+  -webkit-font-smoothing:antialiased;
+}
 
-  a { color: inherit; text-decoration: none; }
+a { color:inherit; text-decoration:none; }
 
-  .utility {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    border-bottom: 1px solid var(--rule);
-  }
+.utility {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  border-bottom:1px solid var(--rule);
+}
 
-  .utility .wrap {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 16px;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
+.utility .wrap {
+  display:flex;
+  justify-content:space-between;
+  padding:8px 16px;
+  max-width:1100px;
+  margin:0 auto;
+}
 
-  .utility .right span { margin-left: 16px; }
+.utility .right span { margin-left:16px; }
 
-  .masthead {
-    text-align: center;
-    padding: 22px 16px 14px;
-    border-bottom: 3px double var(--ink);
-  }
+.masthead {
+  text-align:center;
+  padding:22px 16px 14px;
+  border-bottom:3px double var(--ink);
+}
 
-  .masthead h1 {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 900;
-    font-size: clamp(34px, 7vw, 58px);
-    margin: 0;
-    letter-spacing: -0.5px;
-    line-height: 1;
-  }
+.masthead h1 {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:900;
+  font-size:clamp(34px,7vw,58px);
+  margin:0;
+  letter-spacing:-0.5px;
+  line-height:1;
+}
 
-  .masthead .tag {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-top: 8px;
-  }
+.masthead .tag {
+  font-family:Inter, Arial, sans-serif;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:8px;
+}
 
-  nav { border-bottom: 1px solid var(--rule); }
+nav { border-bottom:1px solid var(--rule); }
 
-  nav ul {
-    list-style: none;
-    margin: 0 auto;
-    padding: 0 16px;
-    max-width: 1100px;
-    display: flex;
-    gap: 22px;
-    overflow-x: auto;
-    white-space: nowrap;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-  }
+nav ul {
+  list-style:none;
+  margin:0 auto;
+  padding:0 16px;
+  max-width:1100px;
+  display:flex;
+  gap:22px;
+  overflow-x:auto;
+  white-space:nowrap;
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  font-weight:600;
+}
 
-  nav li { padding: 12px 0; }
+nav li { padding:12px 0; }
 
-  nav li.active {
-    color: var(--accent);
-    box-shadow: inset 0 -3px 0 var(--accent);
-  }
+nav li.active {
+  color:var(--accent);
+  box-shadow:inset 0 -3px 0 var(--accent);
+}
 
-  main {
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 32px 16px 56px;
-  }
+main {
+  max-width:700px;
+  margin:0 auto;
+  padding:32px 16px 56px;
+}
 
-  .kicker {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
+.kicker {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--accent);
+}
 
-  .headline {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    font-size: clamp(28px, 5vw, 42px);
-    line-height: 1.15;
-    margin: 10px 0 18px;
-  }
+.headline {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  font-size:clamp(28px,5vw,42px);
+  line-height:1.15;
+  margin:10px 0 18px;
+}
 
-  .meta {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    color: var(--muted);
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 12px 0;
-    margin-bottom: 28px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-  }
+.meta {
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  color:var(--muted);
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding:12px 0;
+  margin-bottom:28px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px;
+}
 
-  .meta strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
+.meta strong {
+  color:var(--ink);
+  font-weight:600;
+}
 
-  .body p {
-    font-size: 19px;
-    line-height: 1.7;
-    margin: 0 0 22px;
-  }
+.body p {
+  font-size:19px;
+  line-height:1.7;
+  margin:0 0 22px;
+}
 
-  .body p:first-child::first-letter {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    float: left;
-    font-size: 64px;
-    line-height: 0.9;
-    padding: 6px 8px 0 0;
-  }
+.body p:first-child::first-letter {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  float:left;
+  font-size:64px;
+  line-height:0.9;
+  padding:6px 8px 0 0;
+}
 
-  .end-rule {
-    border: 0;
-    border-top: 1px solid var(--rule);
-    margin: 36px 0 0;
-  }
+.end-rule {
+  border:0;
+  border-top:1px solid var(--rule);
+  margin:36px 0 0;
+}
 
-  footer {
-    background: var(--band);
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    text-align: center;
-    padding: 28px 16px;
-  }
+footer {
+  background:var(--band);
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  padding:28px 16px;
+}
 
-  footer .name {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 20px;
-    color: var(--ink);
-    font-weight: 900;
-    margin-bottom: 6px;
-  }
+footer .name {
+  font-family:"Playfair Display", Georgia, serif;
+  font-size:20px;
+  color:var(--ink);
+  font-weight:900;
+  margin-bottom:6px;
+}
 
-  @media (max-width: 600px) {
-    .utility .right { display: none; }
-    .body p { font-size: 17px; }
-  }
+@media (max-width:600px) {
+  .utility .right { display:none; }
+  .body p { font-size:17px; }
+}
 </style>
 </head>
 
@@ -216,7 +217,7 @@
 <div class="kicker">Community</div>
 
 <h2 class="headline">
-  Local gym updates fitness floor with new equipment and expanded classes
+Local gym updates fitness floor with new equipment and expanded classes
 </h2>
 
 <div class="meta">
@@ -240,9 +241,9 @@
 
 <p>“There’s kind of an <strong>unwritten gym code</strong>,” she said. “If someone is waiting, you try not to sit on a machine forever. You let people work in when you can, and you put things back when you’re finished.”</p>
 
-<p>Manager Elena Park said those expectations matter most during the evening rush.</p>
+<p>Manager Elena Morris said those expectations matter most during the evening rush.</p>
 
-<p>“People have different workouts and different amounts of time,” Park said. “The challenge is that everyone is using the same equipment, especially between about five and seven.”</p>
+<p>“People have different workouts and different amounts of time,” Morris said. “The challenge is that everyone is using the same equipment, especially between about five and seven.”</p>
 
 <p>Riverview has posted reminders asking members to <strong>return weights, avoid holding equipment they are not using and be mindful of others waiting</strong> during busy periods. The gym asks members to keep phone breaks short when others are waiting for the same equipment.</p>
 
@@ -260,7 +261,7 @@
 
 <p>“You can add another machine, but if somebody has their towel on one thing, their phone on another and they’re using something else, people are still going to be waiting,” she said.</p>
 
-<p>Park said staff try to balance reminders about etiquette with the reality that people train in different ways.</p>
+<p>Morris said staff try to balance reminders about etiquette with the reality that people train in different ways.</p>
 
 <p>“Someone taking a longer rest between heavy sets isn’t necessarily wasting time,” she said. “But during a busy period, we ask people to be aware when others are waiting and to share equipment where it makes sense.”</p>
 
@@ -268,7 +269,7 @@
 
 <p>“I don’t need the gym to be empty,” he said. “I just want to come in, get through what I planned and get home for dinner.”</p>
 
-<p>Park said that was ultimately the goal of the changes.</p>
+<p>Morris said that was ultimately the goal of the changes.</p>
 
 <p>“We can’t eliminate busy times,” she said. “We’re trying to make the space work better and make it easier for people to get their workouts done without unnecessary waiting.”</p>
 
