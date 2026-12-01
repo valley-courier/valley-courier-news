@@ -4,182 +4,183 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local gym updates locker-room policy after hearing from transgender members | The Valley Courier</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-  :root {
-    --ink: #1a1a1a;
-    --muted: #5f6368;
-    --rule: #d9d9d9;
-    --accent: #8b1e1e;
-    --bg: #ffffff;
-    --band: #f5f3ef;
-  }
+:root {
+  --ink:#1a1a1a;
+  --muted:#5f6368;
+  --rule:#d9d9d9;
+  --accent:#8b1e1e;
+  --bg:#ffffff;
+  --band:#f5f3ef;
+}
 
-  * { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-  }
+html, body {
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--ink);
+}
 
-  body {
-    font-family: "Source Serif 4", Georgia, serif;
-    -webkit-font-smoothing: antialiased;
-  }
+body {
+  font-family:"Source Serif 4", Georgia, serif;
+  -webkit-font-smoothing:antialiased;
+}
 
-  a { color: inherit; text-decoration: none; }
+a { color:inherit; text-decoration:none; }
 
-  .utility {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    border-bottom: 1px solid var(--rule);
-  }
+.utility {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  border-bottom:1px solid var(--rule);
+}
 
-  .utility .wrap {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 16px;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
+.utility .wrap {
+  display:flex;
+  justify-content:space-between;
+  padding:8px 16px;
+  max-width:1100px;
+  margin:0 auto;
+}
 
-  .utility .right span { margin-left: 16px; }
+.utility .right span { margin-left:16px; }
 
-  .masthead {
-    text-align: center;
-    padding: 22px 16px 14px;
-    border-bottom: 3px double var(--ink);
-  }
+.masthead {
+  text-align:center;
+  padding:22px 16px 14px;
+  border-bottom:3px double var(--ink);
+}
 
-  .masthead h1 {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 900;
-    font-size: clamp(34px, 7vw, 58px);
-    margin: 0;
-    letter-spacing: -0.5px;
-    line-height: 1;
-  }
+.masthead h1 {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:900;
+  font-size:clamp(34px,7vw,58px);
+  margin:0;
+  letter-spacing:-0.5px;
+  line-height:1;
+}
 
-  .masthead .tag {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-top: 8px;
-  }
+.masthead .tag {
+  font-family:Inter, Arial, sans-serif;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:8px;
+}
 
-  nav { border-bottom: 1px solid var(--rule); }
+nav { border-bottom:1px solid var(--rule); }
 
-  nav ul {
-    list-style: none;
-    margin: 0 auto;
-    padding: 0 16px;
-    max-width: 1100px;
-    display: flex;
-    gap: 22px;
-    overflow-x: auto;
-    white-space: nowrap;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-  }
+nav ul {
+  list-style:none;
+  margin:0 auto;
+  padding:0 16px;
+  max-width:1100px;
+  display:flex;
+  gap:22px;
+  overflow-x:auto;
+  white-space:nowrap;
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  font-weight:600;
+}
 
-  nav li { padding: 12px 0; }
+nav li { padding:12px 0; }
 
-  nav li.active {
-    color: var(--accent);
-    box-shadow: inset 0 -3px 0 var(--accent);
-  }
+nav li.active {
+  color:var(--accent);
+  box-shadow:inset 0 -3px 0 var(--accent);
+}
 
-  main {
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 32px 16px 56px;
-  }
+main {
+  max-width:700px;
+  margin:0 auto;
+  padding:32px 16px 56px;
+}
 
-  .kicker {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
+.kicker {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--accent);
+}
 
-  .headline {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    font-size: clamp(28px, 5vw, 42px);
-    line-height: 1.15;
-    margin: 10px 0 18px;
-  }
+.headline {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  font-size:clamp(28px,5vw,42px);
+  line-height:1.15;
+  margin:10px 0 18px;
+}
 
-  .meta {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    color: var(--muted);
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 12px 0;
-    margin-bottom: 28px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-  }
+.meta {
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  color:var(--muted);
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding:12px 0;
+  margin-bottom:28px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px;
+}
 
-  .meta strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
+.meta strong {
+  color:var(--ink);
+  font-weight:600;
+}
 
-  .body p {
-    font-size: 19px;
-    line-height: 1.7;
-    margin: 0 0 22px;
-  }
+.body p {
+  font-size:19px;
+  line-height:1.7;
+  margin:0 0 22px;
+}
 
-  .body p:first-child::first-letter {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    float: left;
-    font-size: 64px;
-    line-height: 0.9;
-    padding: 6px 8px 0 0;
-  }
+.body p:first-child::first-letter {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  float:left;
+  font-size:64px;
+  line-height:0.9;
+  padding:6px 8px 0 0;
+}
 
-  .end-rule {
-    border: 0;
-    border-top: 1px solid var(--rule);
-    margin: 36px 0 0;
-  }
+.end-rule {
+  border:0;
+  border-top:1px solid var(--rule);
+  margin:36px 0 0;
+}
 
-  footer {
-    background: var(--band);
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    text-align: center;
-    padding: 28px 16px;
-  }
+footer {
+  background:var(--band);
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  padding:28px 16px;
+}
 
-  footer .name {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 20px;
-    color: var(--ink);
-    font-weight: 900;
-    margin-bottom: 6px;
-  }
+footer .name {
+  font-family:"Playfair Display", Georgia, serif;
+  font-size:20px;
+  color:var(--ink);
+  font-weight:900;
+  margin-bottom:6px;
+}
 
-  @media (max-width: 600px) {
-    .utility .right { display: none; }
-    .body p { font-size: 17px; }
-  }
+@media (max-width:600px) {
+  .utility .right { display:none; }
+  .body p { font-size:17px; }
+}
 </style>
 </head>
 
@@ -216,7 +217,7 @@
 <div class="kicker">Community</div>
 
 <h2 class="headline">
-  Local gym updates locker-room policy after hearing from transgender members
+Local gym updates locker-room policy after hearing from transgender members
 </h2>
 
 <div class="meta">
@@ -244,21 +245,21 @@
 
 <p>“You’re changing clothes, so privacy is going to come to mind,” she said. “I wanted to know what would actually be different here.”</p>
 
-<p>However, research in the United States has not found evidence that allowing transgender people to use gendered facilities according to their gender identity <strong>increases safety or privacy violations</strong>.</p>
+<p>Questions about safety and privacy have also been examined in U.S. research, which <strong>has not found evidence</strong> that allowing transgender people to use gendered facilities according to their gender identity increases safety or privacy violations.</p>
 
-<p>Manager Elena Park said transgender members raised another concern: whether they would be questioned or <strong>seen as belonging there at all</strong>.</p>
+<p>Manager Elena Morris said transgender members raised another concern: whether they would be questioned or <strong>seen as belonging there at all</strong>.</p>
 
-<p>“Some members told us they worried about standing out or being questioned,” Park said. “They wanted to know they could use the gym like anyone else.”</p>
+<p>“Some members told us they worried about standing out or being questioned,” Morris said. “They wanted to know they could use the gym like anyone else.”</p>
 
 <p>Near the locker rooms, a sign now states: <strong><em>“Transgender and gender-diverse members are welcome here.”</em></strong></p>
 
-<p>Park said Riverview wanted that message to be clear to everyone who uses the gym.</p>
+<p>Morris said Riverview sees the message as part of the kinds of expectations gym members are already used to.</p>
 
-<p>“Every gym has expectations about how members use the space and treat the people around them,” she said. “Here, <strong>respecting transgender members and following the policy is part of that</strong>.”</p>
+<p>“Gyms already have expectations about how people share the space — putting weights back, wiping down equipment, giving people room and treating other members respectfully,” she said. “<strong>We’re making clear that respecting transgender members is part of those expectations.</strong>”</p>
 
-<p>Brooks said she understood the sign in much the same way.</p>
+<p>Brooks said that made sense to her.</p>
 
-<p>“There are rules about putting weights back, giving people space and treating other members respectfully,” she said. “<strong>To me, this is another expectation about how people are supposed to treat each other here.</strong>”</p>
+<p>“Every gym has rules about how people are supposed to use the space and treat each other,” she said. “<strong>To me, this is part of that.</strong>”</p>
 
 <p>Jordan Lee, 31, is transgender and has been using gyms for years.</p>
 
@@ -268,9 +269,9 @@
 
 <p>“I don’t need the gym to make a big deal about me being trans,” she said. “<strong>I just want to know I’m allowed to be there without having to explain myself.</strong> Seeing it written down means I don’t have to guess.”</p>
 
-<p>Park said the policy is one way the gym communicates what members can expect.</p>
+<p>Morris said the policy is one way the gym communicates what members can expect.</p>
 
-<p>“We want <strong>transgender and cisgender members alike to know they are welcome to use the gym and its facilities</strong>,” she said. “People may have different experiences, but they should know they have a place here.”</p>
+<p>“We want it to be clear that <strong>transgender members are welcome to use the gym and its facilities</strong>,” she said. “Members should know that this is part of how Riverview operates.”</p>
 
 <p>For Lee, that clarity matters.</p>
 
