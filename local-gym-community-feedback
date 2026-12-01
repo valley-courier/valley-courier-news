@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local gym updates locker-room policy after hearing from members | The Valley Courier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #5f6368;
+    --rule: #d9d9d9;
+    --accent: #8b1e1e;
+    --bg: #ffffff;
+    --band: #f5f3ef;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: "Source Serif 4", Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* Top utility bar */
+  .utility {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .utility .wrap {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 16px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .utility .right span {
+    margin-left: 16px;
+  }
+
+  /* Masthead */
+  .masthead {
+    text-align: center;
+    padding: 22px 16px 14px;
+    border-bottom: 3px double var(--ink);
+  }
+
+  .masthead h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 900;
+    font-size: clamp(34px, 7vw, 58px);
+    margin: 0;
+    letter-spacing: -0.5px;
+    line-height: 1;
+  }
+
+  .masthead .tag {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+
+  /* Nav */
+  nav {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0 16px;
+    max-width: 1100px;
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  nav li {
+    padding: 12px 0;
+  }
+
+  nav li.active {
+    color: var(--accent);
+    box-shadow: inset 0 -3px 0 var(--accent);
+  }
+
+  /* Article */
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 32px 16px 56px;
+  }
+
+  .kicker {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .headline {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(28px, 5vw, 42px);
+    line-height: 1.15;
+    margin: 10px 0 18px;
+  }
+
+  .meta {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 0;
+    margin-bottom: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+
+  .meta strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .body p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+  }
+
+  .body p:first-child::first-letter {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+    float: left;
+    font-size: 64px;
+    line-height: 0.9;
+    padding: 6px 8px 0 0;
+  }
+
+  .end-rule {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 36px 0 0;
+  }
+
+  footer {
+    background: var(--band);
+    font-family: Inter, Arial, sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+    padding: 28px 16px;
+  }
+
+  footer .name {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 20px;
+    color: var(--ink);
+    font-weight: 900;
+    margin-bottom: 6px;
+  }
+
+  @media (max-width: 600px) {
+    .utility .right {
+      display: none;
+    }
+
+    .body p {
+      font-size: 17px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <div class="left">Local news, weather &amp; community</div>
+    <div class="right">
+      <span>Subscribe</span>
+      <span>Sign in</span>
+    </div>
+  </div>
+</div>
+
+<header class="masthead">
+  <h1>The Valley Courier</h1>
+  <div class="tag">Community news since 1962</div>
+</header>
+
+<nav>
+  <ul>
+    <li>Home</li>
+    <li>Local</li>
+    <li class="active">Community</li>
+    <li>Health</li>
+    <li>Business</li>
+    <li>Sports</li>
+    <li>Opinion</li>
+    <li>Arts</li>
+  </ul>
+</nav>
+
+<main>
+  <article>
+
+    <!-- ============ ARTICLE CONTENT: SUPERORDINATE CONDITION ============ -->
+
+    <div class="kicker">Community</div>
+
+    <h2 class="headline">
+      Local gym updates locker-room policy after hearing from members
+    </h2>
+
+    <div class="meta">
+      <span>By <strong>Courier Staff</strong></span>
+      <span>6 min read</span>
+    </div>
+
+    <div class="body">
+
+      <p>
+        When Riverview Fitness updated its locker-room policy this spring, members had questions.
+      </p>
+
+      <p>
+        The independent community gym kept its men’s and women’s locker rooms but made clear that
+        <strong>members, including transgender members, could use the men’s or women’s locker room according to their gender identity</strong>.
+        Private stalls and enclosed showers remained available to anyone who wanted more privacy.
+      </p>
+
+      <p>
+        The <em>Courier</em> spoke with Riverview members about what the change had meant in practice.
+      </p>
+
+      <p>
+        Mike Reynolds, a 46-year-old mechanic who has belonged to gyms for most of his adult life, said he was unsure when he first heard about it.
+      </p>
+
+      <p>
+        “I’ll be straight with you, I had questions,” Reynolds said. “I grew up with a men’s locker room and a women’s locker room. That was <em>just normal</em> to me.”
+      </p>
+
+      <p>
+        <strong>Privacy and safety</strong> were among the first things he thought about.
+      </p>
+
+      <p>
+        “I have a wife and a daughter, so of course I think about whether people are going to feel comfortable and safe,” he said. “I’d heard a lot about this issue, but I didn’t really know what the policy would mean when you were actually at the gym.”
+      </p>
+
+      <p>
+        Dana Brooks, 38, who has used Riverview for about three years, said she also wondered how the policy would work.
+      </p>
+
+      <p>
+        “You’re changing clothes, so privacy is going to come to mind,” she said. “But we’re all coming here to work out. I mostly wanted to know how it would work in practice.”
+      </p>
+
+      <p>
+        Questions about safety and privacy have also been examined in U.S. research, which
+        <strong>has not found evidence</strong> that allowing transgender people to use gendered facilities according to their gender identity increases safety or privacy violations.
+      </p>
+
+      <p>
+        Manager Elena Park said Riverview approached the change by thinking about what brings people into the gym in the first place.
+      </p>
+
+      <p>
+        “People might have different routines, but they come here to be active,” Park said. “Once they walk through the doors, they’re Riverview members using the same space.”
+      </p>
+
+      <p>
+        Near the locker rooms, a sign now reads:
+        <strong><em>“One gym. One community. We all train here.”</em></strong>
+      </p>
+
+      <p>
+        Park said the message reflects the way people already experience the gym.
+      </p>
+
+      <p>
+        “You see many of the same people every week,” she said. “You take classes together, share equipment and work around each other. Over time, those are the people you think of as part of the gym.”
+      </p>
+
+      <p>
+        Brooks said that sense of familiarity matters.
+      </p>
+
+      <p>
+        “You start recognizing the regulars pretty quickly,” she said. “They’re the people you see when you come in after work or take the same class every week.
+        <strong>It starts to feel like our gym, not just a room full of strangers.</strong>”
+      </p>
+
+      <p>
+        Jordan Lee, 31, is transgender and has been using gyms for years.
+      </p>
+
+      <p>
+        “There are places where you walk in and start wondering whether you’re the kind of person who fits there,” Lee said. “You notice who is looking at you. You can spend a lot of energy wondering what other people think before you’ve even started your workout.”
+      </p>
+
+      <p>
+        Lee said that feeling changes when she can think of herself as part of the group using the space.
+      </p>
+
+      <p>
+        “If I come in thinking, <strong>I’m one of the people who works out here</strong>, that changes where my attention goes,” she said. “I see other members doing their thing, and I’m here doing mine.”
+      </p>
+
+      <p>
+        For Lee, that does not mean her transgender identity disappears.
+      </p>
+
+      <p>
+        “Being trans is part of who I am,” she said. “But I also see myself as a <strong>member of Riverview</strong>. I don’t feel like I have to choose between those things.
+        <strong>I can show up as myself and know I’m part of this place.</strong>”
+      </p>
+
+    </div>
+
+    <!-- ============ END ARTICLE CONTENT ============ -->
+
+  </article>
+
+  <hr class="end-rule">
+</main>
+
+<footer>
+  <div class="name">The Valley Courier</div>
+  <div>About · Contact · Privacy · Terms</div>
+</footer>
+
+</body>
+</html>
