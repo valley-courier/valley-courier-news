@@ -4,182 +4,183 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>More travellers are packing lighter for short trips | The Valley Courier</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-  :root {
-    --ink: #1a1a1a;
-    --muted: #5f6368;
-    --rule: #d9d9d9;
-    --accent: #8b1e1e;
-    --bg: #ffffff;
-    --band: #f5f3ef;
-  }
+:root {
+  --ink:#1a1a1a;
+  --muted:#5f6368;
+  --rule:#d9d9d9;
+  --accent:#8b1e1e;
+  --bg:#ffffff;
+  --band:#f5f3ef;
+}
 
-  * { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-  }
+html, body {
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--ink);
+}
 
-  body {
-    font-family: "Source Serif 4", Georgia, serif;
-    -webkit-font-smoothing: antialiased;
-  }
+body {
+  font-family:"Source Serif 4", Georgia, serif;
+  -webkit-font-smoothing:antialiased;
+}
 
-  a { color: inherit; text-decoration: none; }
+a { color:inherit; text-decoration:none; }
 
-  .utility {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    border-bottom: 1px solid var(--rule);
-  }
+.utility {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  border-bottom:1px solid var(--rule);
+}
 
-  .utility .wrap {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 16px;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
+.utility .wrap {
+  display:flex;
+  justify-content:space-between;
+  padding:8px 16px;
+  max-width:1100px;
+  margin:0 auto;
+}
 
-  .utility .right span { margin-left: 16px; }
+.utility .right span { margin-left:16px; }
 
-  .masthead {
-    text-align: center;
-    padding: 22px 16px 14px;
-    border-bottom: 3px double var(--ink);
-  }
+.masthead {
+  text-align:center;
+  padding:22px 16px 14px;
+  border-bottom:3px double var(--ink);
+}
 
-  .masthead h1 {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 900;
-    font-size: clamp(34px, 7vw, 58px);
-    margin: 0;
-    letter-spacing: -0.5px;
-    line-height: 1;
-  }
+.masthead h1 {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:900;
+  font-size:clamp(34px,7vw,58px);
+  margin:0;
+  letter-spacing:-0.5px;
+  line-height:1;
+}
 
-  .masthead .tag {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-top: 8px;
-  }
+.masthead .tag {
+  font-family:Inter, Arial, sans-serif;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:8px;
+}
 
-  nav { border-bottom: 1px solid var(--rule); }
+nav { border-bottom:1px solid var(--rule); }
 
-  nav ul {
-    list-style: none;
-    margin: 0 auto;
-    padding: 0 16px;
-    max-width: 1100px;
-    display: flex;
-    gap: 22px;
-    overflow-x: auto;
-    white-space: nowrap;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-  }
+nav ul {
+  list-style:none;
+  margin:0 auto;
+  padding:0 16px;
+  max-width:1100px;
+  display:flex;
+  gap:22px;
+  overflow-x:auto;
+  white-space:nowrap;
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  font-weight:600;
+}
 
-  nav li { padding: 12px 0; }
+nav li { padding:12px 0; }
 
-  nav li.active {
-    color: var(--accent);
-    box-shadow: inset 0 -3px 0 var(--accent);
-  }
+nav li.active {
+  color:var(--accent);
+  box-shadow:inset 0 -3px 0 var(--accent);
+}
 
-  main {
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 32px 16px 56px;
-  }
+main {
+  max-width:700px;
+  margin:0 auto;
+  padding:32px 16px 56px;
+}
 
-  .kicker {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
+.kicker {
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--accent);
+}
 
-  .headline {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    font-size: clamp(28px, 5vw, 42px);
-    line-height: 1.15;
-    margin: 10px 0 18px;
-  }
+.headline {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  font-size:clamp(28px,5vw,42px);
+  line-height:1.15;
+  margin:10px 0 18px;
+}
 
-  .meta {
-    font-family: Inter, Arial, sans-serif;
-    font-size: 13px;
-    color: var(--muted);
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    padding: 12px 0;
-    margin-bottom: 28px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-  }
+.meta {
+  font-family:Inter, Arial, sans-serif;
+  font-size:13px;
+  color:var(--muted);
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding:12px 0;
+  margin-bottom:28px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px;
+}
 
-  .meta strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
+.meta strong {
+  color:var(--ink);
+  font-weight:600;
+}
 
-  .body p {
-    font-size: 19px;
-    line-height: 1.7;
-    margin: 0 0 22px;
-  }
+.body p {
+  font-size:19px;
+  line-height:1.7;
+  margin:0 0 22px;
+}
 
-  .body p:first-child::first-letter {
-    font-family: "Playfair Display", Georgia, serif;
-    font-weight: 700;
-    float: left;
-    font-size: 64px;
-    line-height: 0.9;
-    padding: 6px 8px 0 0;
-  }
+.body p:first-child::first-letter {
+  font-family:"Playfair Display", Georgia, serif;
+  font-weight:700;
+  float:left;
+  font-size:64px;
+  line-height:0.9;
+  padding:6px 8px 0 0;
+}
 
-  .end-rule {
-    border: 0;
-    border-top: 1px solid var(--rule);
-    margin: 36px 0 0;
-  }
+.end-rule {
+  border:0;
+  border-top:1px solid var(--rule);
+  margin:36px 0 0;
+}
 
-  footer {
-    background: var(--band);
-    font-family: Inter, Arial, sans-serif;
-    font-size: 12px;
-    color: var(--muted);
-    text-align: center;
-    padding: 28px 16px;
-  }
+footer {
+  background:var(--band);
+  font-family:Inter, Arial, sans-serif;
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  padding:28px 16px;
+}
 
-  footer .name {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 20px;
-    color: var(--ink);
-    font-weight: 900;
-    margin-bottom: 6px;
-  }
+footer .name {
+  font-family:"Playfair Display", Georgia, serif;
+  font-size:20px;
+  color:var(--ink);
+  font-weight:900;
+  margin-bottom:6px;
+}
 
-  @media (max-width: 600px) {
-    .utility .right { display: none; }
-    .body p { font-size: 17px; }
-  }
+@media (max-width:600px) {
+  .utility .right { display:none; }
+  .body p { font-size:17px; }
+}
 </style>
 </head>
 
@@ -216,7 +217,7 @@
 <div class="kicker">Community</div>
 
 <h2 class="headline">
-  More travellers are packing lighter for short trips
+More travellers are packing lighter for short trips
 </h2>
 
 <div class="meta">
@@ -232,17 +233,17 @@
 
 <p>For a three-day trip last spring, the 46-year-old mechanic decided to travel with only a carry-on. Checking a bag can add another cost to a trip and more time at the airport, especially when travellers have to wait at baggage claim after landing.</p>
 
-<p>Local travel adviser Elena Park said those trade-offs have become part of how people plan shorter trips.</p>
+<p>Local travel adviser Elena Morris said those trade-offs have become part of how people plan shorter trips.</p>
 
-<p>“For a three- or four-day trip, people are asking whether checking a bag is worth the extra time and expense,” Park said. “Sometimes it is. Sometimes they would rather make a few choices before they leave.”</p>
+<p>“For a three- or four-day trip, people are asking whether checking a bag is worth the extra time and expense,” Morris said. “Sometimes it is. Sometimes they would rather make a few choices before they leave.”</p>
 
-<p>Park said the decision can also be complicated by baggage fees and size limits that vary between airlines and ticket types. <strong>Those differences make the final cost of a short trip harder to predict.</strong></p>
+<p>Morris said the decision can also be complicated by baggage fees and size limits that vary between airlines and ticket types. <strong>Those differences make the final cost of a short trip harder to predict.</strong></p>
 
 <p>Dana Brooks, 38, said she used to pack for everything that might happen rather than what she had actually planned.</p>
 
 <p>“I’d pack for rain, a nice dinner, a cold evening and then some random thing I might decide to do,” she said. “Most of it came home untouched.”</p>
 
-<p>Park said smaller bags require travellers to decide <strong>what is actually necessary</strong>.</p>
+<p>Morris said smaller bags require travellers to decide <strong>what is actually necessary</strong>.</p>
 
 <p>“The easiest way to overpack is to prepare for every possible version of the trip,” she said. “You end up carrying things for plans you never had.”</p>
 
@@ -262,7 +263,7 @@
 
 <p>“I’m not trying to pack as little as possible,” she said. “I just don’t like paying to check a bag or spending extra time waiting for it if I don’t need to.”</p>
 
-<p>Park said travelling with less also has limits. Some trips require formal clothing or other items that are harder to fit into a carry-on.</p>
+<p>Morris said travelling with less also has limits. Some trips require formal clothing or other items that are harder to fit into a carry-on.</p>
 
 <p>“This isn’t about saying everyone should travel with one small bag,” she said. “It’s about deciding whether the extra bag is worth the cost and hassle.”</p>
 
